@@ -785,13 +785,13 @@ func (m *Main) keyMsgHandle(msg tea.KeyMsg, a *App) (Page, tea.Cmd) {
 	}
 
 	switch key {
-	case "j", "J", "down":
+	case "n", "N", "down":
 		newPage = m.MoveDown()
-	case "k", "K", "up":
+	case "i", "I", "up":
 		newPage = m.MoveUp()
-	case "h", "H", "left":
+	case "y", "Y", "left":
 		newPage = m.MoveLeft()
-	case "l", "L", "right":
+	case "o", "O", "right":
 		newPage = m.MoveRight()
 	case "0", "1", "2", "3", "4", "5", "6", "7", "8", "9":
 		num, _ := strconv.Atoi(key)
@@ -809,7 +809,7 @@ func (m *Main) keyMsgHandle(msg tea.KeyMsg, a *App) (Page, tea.Cmd) {
 		newPage = m.MoveTop()
 	case "G":
 		newPage = m.MoveBottom()
-	case "n", "N", "enter":
+	case "enter":
 		newPage = m.EnterMenu(nil, nil)
 	case "b", "B", "esc":
 		newPage = m.BackMenu()
